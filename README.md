@@ -7,7 +7,7 @@ A lightweight, non-admin utility for Windows 11 designed to harvest Retail Demo 
 
 ## 📖 How to Use (Quick Start)
 
-1. **Download:** Click the green **Code** button above and select **Download ZIP**, then extract it to your USB drive (e.g., `D:\your_folder`).
+1. **Download:** Visit the releases page and download the Zip file in the latest release (ex. Windows-RDX-Collector.V1.4-7-26.zip,) then extract it to your USB drive (e.g., `D:\your_folder`).
 2. **Plug In:** Insert the USB drive into the target Windows 11 machine.
 3. **Run:** Double-click `Run-Collector.bat` inside your chosen folder.
 4. **Select:** Choose an option from the menu:
@@ -33,6 +33,6 @@ Once run, your folder will look like this:
 └── Wallpapers\
     └── 2026-04-07\
         └── LENOVO_21QTCTO1WW\
-
+```
 ## ⚖️ License
 This project is licensed under the MIT License. Attribution to notbot06 is required.
